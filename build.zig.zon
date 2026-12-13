@@ -1,0 +1,28 @@
+.{
+    .name = .zoroi,
+    .version = "0.0.0",
+    .fingerprint = 0x977bfa8c155c8c43, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .vulkan = .{
+            .url = "https://github.com/Snektron/vulkan-zig/archive/refs/heads/zig-0.17-compat.tar.gz",
+            .hash = "vulkan-0.0.0-r7Ytx_uJAwBcp9ZoGQHwEQ0OWIfSErGulcgjKI8lZRPS",
+        },
+        .vulkan_headers = .{
+            .url = "git+https://github.com/KhronosGroup/Vulkan-Headers#d277a0a3cda9c682708c93279f0c72cd6b0ae3f3",
+            .hash = "N-V-__8AAB5MiwIHZ-xzOzH98dswZMouQWfEZ1cimKD-hmEt",
+        },
+        .wably = .{
+            .url = "https://codeberg.org/kaifsyy/wably/archive/main.tar.gz",
+            .hash = "wably-0.2.0-vIjrg4isAwB0s3u3EK4v2d84PgrEf5u6PtxYIuvUB3st",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        // For example...
+        //"LICENSE",
+        //"README.md",
+    },
+}
